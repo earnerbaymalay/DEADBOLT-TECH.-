@@ -1,0 +1,53 @@
+name: Autonomous Ad Budget & CPA Guardrails
+
+on:
+  schedule:
+    # Daily at 06:00 AEST (20:00 UTC)
+    - cron: '0 20 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  audit-ad-guardrails:
+    name: Enforce 35% Contribution Margin CPA Stop-Loss Rules
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Verify unit economics math
+        run: npx tsx --test scripts/marketing/unitEconomics.test.ts
+
+      - name: Generate daily CPA stop-loss & ROAS budget guardrails
+        run: npx tsx scripts/marketing/generateCampaignPack.ts guardrails
+
+      - name: Regenerate Margin Protection & Outlay PDF
+        run: npx tsx scripts/generate-financial-pdf.ts
+
+      - name: Upload ad-guardrail & PDF artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: ad-guardrails-and-pdf
+          path: |
+            marketing/ad-rules/latest-budget-guardrails.json
+            public/deadbolt-tech-unit-economics-plan.pdf
+
+      - name: Sync stop-loss rules to ad automation webhook (optional)
+        if: ${{ secrets.AD_GUARDRAIL_WEBHOOK_URL != '' }}
+        env:
+          WEBHOOK_URL: ${{ secrets.AD_GUARDRAIL_WEBHOOK_URL }}
+        run: |
+          curl -fsSL -X POST "$WEBHOOK_URL" \
+            -H "Content-Type: application/json" \
+            --data-binary "@marketing/ad-rules/latest-budget-guardrails.json"

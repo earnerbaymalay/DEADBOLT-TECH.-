@@ -1,0 +1,6 @@
+{
+  "name": "DEADBOLT TECH. — Sovereign Hardware Walkthrough",
+  "description": "90-second 16:9 (1920x1080, 30fps) forensic brand and product walkthrough for DEADBOLT TECH. (deadbolttech.com.au), Australia's sovereign mail-in privacy hardware and zero-access OEM repair lab.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

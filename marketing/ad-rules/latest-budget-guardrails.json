@@ -1,0 +1,206 @@
+{
+  "generatedAt": "2026-12-10T13:29:03.928Z",
+  "policy": "STRICT_CONTRIBUTION_MARGIN_PROTECTION",
+  "maxCpaPctOfContribution": 0.35,
+  "fixedMonthlyOverheadAud": 322,
+  "payidFirstSettlement": true,
+  "guardrails": [
+    {
+      "skuCode": "P9P-A256",
+      "name": "Pixel 9 Pro (A-Grade 256GB GrapheneOS)",
+      "contributionMarginAud": 276.18,
+      "maxAllowableCpaAud": 96,
+      "recommendedDailyCapAud": 15,
+      "minTargetRoas": 11.54,
+      "stopLossRule": "Auto-pause ad group if 7-day CPA > $96 AUD or ROAS < 11.54x"
+    },
+    {
+      "skuCode": "KIT-01",
+      "name": "Sovereign Daily Kit (P9P + YubiKey + Faraday)",
+      "contributionMarginAud": 305.55,
+      "maxAllowableCpaAud": 106,
+      "recommendedDailyCapAud": 25,
+      "minTargetRoas": 11.55,
+      "stopLossRule": "Auto-pause ad group if 7-day CPA > $106 AUD or ROAS < 11.55x"
+    },
+    {
+      "skuCode": "KIT-02",
+      "name": "Executive Clean Travel Kit (B2B Pixel 8a)",
+      "contributionMarginAud": 255.55,
+      "maxAllowableCpaAud": 89,
+      "recommendedDailyCapAud": 15,
+      "minTargetRoas": 10.39,
+      "stopLossRule": "Auto-pause ad group if 7-day CPA > $89 AUD or ROAS < 10.39x"
+    },
+    {
+      "skuCode": "KIT-03",
+      "name": "Zero-Trust Desk Bundle (ThinkPad X1 1TB)",
+      "contributionMarginAud": 410.45,
+      "maxAllowableCpaAud": 143,
+      "recommendedDailyCapAud": 25,
+      "minTargetRoas": 12.77,
+      "stopLossRule": "Auto-pause ad group if 7-day CPA > $143 AUD or ROAS < 12.77x"
+    },
+    {
+      "skuCode": "BRY-AX",
+      "name": "GL.iNet Beryl AX (OpenWrt WireGuard)",
+      "contributionMarginAud": 102.27,
+      "maxAllowableCpaAud": 35,
+      "recommendedDailyCapAud": 10,
+      "minTargetRoas": 9.06,
+      "stopLossRule": "Auto-pause ad group if 7-day CPA > $35 AUD or ROAS < 9.06x"
+    },
+    {
+      "skuCode": "REP-01",
+      "name": "Zero-Access Pixel 9 Pro OEM OLED Repair",
+      "contributionMarginAud": 114.27,
+      "maxAllowableCpaAud": 39,
+      "recommendedDailyCapAud": 10,
+      "minTargetRoas": 8.14,
+      "stopLossRule": "Auto-pause ad group if 7-day CPA > $39 AUD or ROAS < 8.14x"
+    },
+    {
+      "skuCode": "REP-04",
+      "name": "BYO ThinkPad LUKS2 + TPM Hardening",
+      "contributionMarginAud": 172.36,
+      "maxAllowableCpaAud": 60,
+      "recommendedDailyCapAud": 15,
+      "minTargetRoas": 3.77,
+      "stopLossRule": "Auto-pause ad group if 7-day CPA > $60 AUD or ROAS < 3.77x"
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "Conservative",
+      "monthlyHardwareUnits": 8,
+      "monthlyRepairUnits": 6,
+      "monthlyKitAttachRate": 0.35,
+      "monthlyAdSpendAud": 450,
+      "monthlyGrossRevenueAud": 11950,
+      "monthlyContributionAud": 3368,
+      "monthlyFixedOverheadAud": 322,
+      "monthlyPreTaxNetAud": 2596,
+      "annualizedPreTaxNetAud": 31152,
+      "blendedRoas": 26.56
+    },
+    {
+      "name": "Base Target",
+      "monthlyHardwareUnits": 20,
+      "monthlyRepairUnits": 14,
+      "monthlyKitAttachRate": 0.5,
+      "monthlyAdSpendAud": 1100,
+      "monthlyGrossRevenueAud": 29590,
+      "monthlyContributionAud": 8410,
+      "monthlyFixedOverheadAud": 322,
+      "monthlyPreTaxNetAud": 6988,
+      "annualizedPreTaxNetAud": 83856,
+      "blendedRoas": 26.9
+    },
+    {
+      "name": "Growth",
+      "monthlyHardwareUnits": 42,
+      "monthlyRepairUnits": 28,
+      "monthlyKitAttachRate": 0.6,
+      "monthlyAdSpendAud": 2400,
+      "monthlyGrossRevenueAud": 61740,
+      "monthlyContributionAud": 17648,
+      "monthlyFixedOverheadAud": 322,
+      "monthlyPreTaxNetAud": 14926,
+      "annualizedPreTaxNetAud": 179112,
+      "blendedRoas": 25.73
+    }
+  ],
+  "skuEconomics": [
+    {
+      "skuCode": "P9P-A256",
+      "name": "Pixel 9 Pro (A-Grade 256GB GrapheneOS)",
+      "sellPriceIncGstAud": 1219,
+      "hardwareCogsAud": 745,
+      "benchPartsAndConsumablesAud": 18,
+      "ausPostExpressAndKitAud": 24,
+      "warrantyReserveAud": 45,
+      "sellPriceExGstAud": 1108.18,
+      "contributionMarginAud": 276.18,
+      "contributionMarginPct": 24.92,
+      "maxAllowableCpaAud": 96
+    },
+    {
+      "skuCode": "KIT-01",
+      "name": "Sovereign Daily Kit (P9P + YubiKey + Faraday)",
+      "sellPriceIncGstAud": 1347,
+      "hardwareCogsAud": 825,
+      "benchPartsAndConsumablesAud": 22,
+      "ausPostExpressAndKitAud": 24,
+      "warrantyReserveAud": 48,
+      "sellPriceExGstAud": 1224.55,
+      "contributionMarginAud": 305.55,
+      "contributionMarginPct": 24.95,
+      "maxAllowableCpaAud": 106
+    },
+    {
+      "skuCode": "KIT-02",
+      "name": "Executive Clean Travel Kit (B2B Pixel 8a)",
+      "sellPriceIncGstAud": 1017,
+      "hardwareCogsAud": 585,
+      "benchPartsAndConsumablesAud": 20,
+      "ausPostExpressAndKitAud": 24,
+      "warrantyReserveAud": 40,
+      "sellPriceExGstAud": 924.55,
+      "contributionMarginAud": 255.55,
+      "contributionMarginPct": 27.64,
+      "maxAllowableCpaAud": 89
+    },
+    {
+      "skuCode": "KIT-03",
+      "name": "Zero-Trust Desk Bundle (ThinkPad X1 1TB)",
+      "sellPriceIncGstAud": 2008,
+      "hardwareCogsAud": 1280,
+      "benchPartsAndConsumablesAud": 28,
+      "ausPostExpressAndKitAud": 32,
+      "warrantyReserveAud": 75,
+      "sellPriceExGstAud": 1825.45,
+      "contributionMarginAud": 410.45,
+      "contributionMarginPct": 22.48,
+      "maxAllowableCpaAud": 143
+    },
+    {
+      "skuCode": "BRY-AX",
+      "name": "GL.iNet Beryl AX (OpenWrt WireGuard)",
+      "sellPriceIncGstAud": 349,
+      "hardwareCogsAud": 168,
+      "benchPartsAndConsumablesAud": 12,
+      "ausPostExpressAndKitAud": 19,
+      "warrantyReserveAud": 16,
+      "sellPriceExGstAud": 317.27,
+      "contributionMarginAud": 102.27,
+      "contributionMarginPct": 32.23,
+      "maxAllowableCpaAud": 35
+    },
+    {
+      "skuCode": "REP-01",
+      "name": "Zero-Access Pixel 9 Pro OEM OLED Repair",
+      "sellPriceIncGstAud": 349,
+      "hardwareCogsAud": 145,
+      "benchPartsAndConsumablesAud": 16,
+      "ausPostExpressAndKitAud": 24,
+      "warrantyReserveAud": 18,
+      "sellPriceExGstAud": 317.27,
+      "contributionMarginAud": 114.27,
+      "contributionMarginPct": 36.02,
+      "maxAllowableCpaAud": 39
+    },
+    {
+      "skuCode": "REP-04",
+      "name": "BYO ThinkPad LUKS2 + TPM Hardening",
+      "sellPriceIncGstAud": 249,
+      "hardwareCogsAud": 0,
+      "benchPartsAndConsumablesAud": 14,
+      "ausPostExpressAndKitAud": 28,
+      "warrantyReserveAud": 12,
+      "sellPriceExGstAud": 226.36,
+      "contributionMarginAud": 172.36,
+      "contributionMarginPct": 76.14,
+      "maxAllowableCpaAud": 60
+    }
+  ]
+}

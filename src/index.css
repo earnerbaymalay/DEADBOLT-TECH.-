@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Barlow Condensed", sans-serif;
+  --font-sans: "Figtree", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-navy-noir: #080C12;
+  --color-graphite: #141A24;
+  --color-graphite-elevated: #1A2230;
+  --color-slate-hairline: #243042;
+  --color-titanium: #DCE3EC;
+  --color-titanium-muted: #8C9BB0;
+  --color-cobalt: #2563EB;
+  --color-cobalt-bright: #3B82F6;
+  --color-cyan-signal: #06B6D4;
+  --color-emerald-verified: #10B981;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #080C12;
+    color: #DCE3EC;
+    font-family: "Figtree", system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+  }
+}
+
+.font-display {
+  font-family: "Barlow Condensed", sans-serif;
+}
+
+.font-sans {
+  font-family: "Figtree", system-ui, -apple-system, sans-serif;
+}
+
+.font-mono {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+.forensic-grid {
+  background-image:
+    linear-gradient(to right, rgba(220, 227, 236, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(220, 227, 236, 0.035) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.forensic-grid-fine {
+  background-image:
+    linear-gradient(to right, rgba(220, 227, 236, 0.02) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(220, 227, 236, 0.02) 1px, transparent 1px);
+  background-size: 16px 16px;
+}
+
+/* Machined 45-degree architectural corner chamfers (non-generic hardware enclosure aesthetic) */
+.chamfer-panel {
+  clip-path: polygon(
+    0 12px,
+    12px 0,
+    100% 0,
+    100% calc(100% - 12px),
+    calc(100% - 12px) 100%,
+    0 100%
+  );
+}
+
+.chamfer-sm {
+  clip-path: polygon(
+    0 7px,
+    7px 0,
+    100% 0,
+    100% calc(100% - 7px),
+    calc(100% - 7px) 100%,
+    0 100%
+  );
+}
+
+/* Precision Vernier ruler ticks for CAD instrument headers */
+.blueprint-ticks {
+  background-image: repeating-linear-gradient(
+    to right,
+    rgba(220, 227, 236, 0.14) 0px,
+    rgba(220, 227, 236, 0.14) 1px,
+    transparent 1px,
+    transparent 12px
+  );
+}
+
+/* Machined brushed-titanium hairline divider */
+.forensic-divider {
+  height: 1px;
+  width: 100%;
+  background: linear-gradient(
+    90deg,
+    rgba(37, 99, 235, 0.55) 0%,
+    rgba(6, 182, 212, 0.45) 28%,
+    rgba(36, 48, 66, 0.7) 72%,
+    transparent 100%
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .motion-safe-only {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
