@@ -19,7 +19,6 @@ import {Divider} from '@astryxdesign/core/Divider';
 import {Grid} from '@astryxdesign/core/Grid';
 import {Icon} from '@astryxdesign/core/Icon';
 import {HStack, VStack} from '@astryxdesign/core/Layout';
-import {ScrollableArea} from '@astryxdesign/core/ScrollableArea';
 import {Section} from '@astryxdesign/core/Section';
 import {Switch} from '@astryxdesign/core/Switch';
 import {Tab, TabList} from '@astryxdesign/core/TabList';
@@ -362,23 +361,17 @@ export function TrustAndStyleGuidePage({onNavigate}: PageProps) {
                 Verified Australian app compatibility and $0-surcharge PayID vs
                 Stripe Payment Link fee disclosure.
               </Text>
-              <ScrollableArea
-                axis="inline"
-                width="100%"
-                label="AU banking and payment transparency table"
-              >
-                <Table
-                  data={AU_BANKING_PAYMENT_ROWS}
-                  idKey="id"
-                  isStriped
-                  hasHover
-                  columns={[
-                    {key: 'system', header: 'App / Payment Rail'},
-                    {key: 'profile', header: 'Configuration'},
-                    {key: 'status', header: 'Status & Fee'},
-                  ]}
-                />
-              </ScrollableArea>
+              <Table
+                data={AU_BANKING_PAYMENT_ROWS}
+                idKey="id"
+                isStriped
+                hasHover
+                columns={[
+                  {key: 'system', header: 'App / Payment Rail'},
+                  {key: 'profile', header: 'Configuration'},
+                  {key: 'status', header: 'Status & Fee'},
+                ]}
+              />
             </VStack>
           </Section>
 

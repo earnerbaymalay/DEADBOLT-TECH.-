@@ -10,7 +10,6 @@ import {Divider} from '@astryxdesign/core/Divider';
 import {Grid} from '@astryxdesign/core/Grid';
 import {Icon} from '@astryxdesign/core/Icon';
 import {HStack, VStack} from '@astryxdesign/core/Layout';
-import {ScrollableArea} from '@astryxdesign/core/ScrollableArea';
 import {Section} from '@astryxdesign/core/Section';
 import {
   SegmentedControl,
@@ -299,21 +298,19 @@ export function PhonesPage({onAddToCart, onNavigate}: PageProps) {
             Compare cosmetic finish, battery floor, and ACL warranty across all
             three grades.
           </Text>
-          <ScrollableArea axis="inline" width="100%" label="Grade comparison table">
-            <Table
-              data={gradeComparisonRows}
-              idKey="id"
-              isStriped
-              hasHover
-              columns={[
-                {key: 'grade', header: 'Grade'},
-                {key: 'warranty', header: 'ACL Warranty'},
-                {key: 'battery', header: 'Battery Floor'},
-                {key: 'cosmetic', header: 'Cosmetic Standard'},
-                {key: 'price', header: 'AUD Price'},
-              ]}
-            />
-          </ScrollableArea>
+          <Table
+            data={gradeComparisonRows}
+            idKey="id"
+            isStriped
+            hasHover
+            columns={[
+              {key: 'grade', header: 'Grade'},
+              {key: 'warranty', header: 'ACL Warranty'},
+              {key: 'battery', header: 'Battery Floor'},
+              {key: 'cosmetic', header: 'Cosmetic Standard'},
+              {key: 'price', header: 'AUD Price'},
+            ]}
+          />
         </VStack>
       </Section>
     </VStack>
