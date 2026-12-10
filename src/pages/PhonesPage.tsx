@@ -1,5 +1,4 @@
 import {useMemo, useState} from 'react';
-import * as stylex from '@stylexjs/stylex';
 import {CheckCircle2, ShieldCheck, Smartphone} from 'lucide-react';
 import {AspectRatio} from '@astryxdesign/core/AspectRatio';
 import {Badge} from '@astryxdesign/core/Badge';
@@ -23,12 +22,6 @@ import {GRADES, PHONE_ADDONS, PHONE_MODELS} from '../data/catalog';
 import type {DeviceGrade, PageProps, PhoneModel} from '../types';
 
 type GenerationFilter = 'All' | 'Pixel 9' | 'Pixel 8' | 'Pixel 7';
-
-const styles = stylex.create({
-  fullWidthTable: {
-    width: '100%',
-  },
-});
 
 function getPriceForGrade(model: PhoneModel, grade: DeviceGrade): number {
   if (grade === 'Open-Box') return model.openBoxAud;
@@ -312,7 +305,6 @@ export function PhonesPage({onAddToCart, onNavigate}: PageProps) {
               idKey="id"
               isStriped
               hasHover
-              xstyle={styles.fullWidthTable}
               columns={[
                 {key: 'grade', header: 'Grade'},
                 {key: 'warranty', header: 'ACL Warranty'},

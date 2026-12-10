@@ -240,7 +240,7 @@ export function TrustAndStyleGuidePage({onNavigate}: PageProps) {
 
       {activeTab === 'trust' ? (
         <VStack gap={6}>
-          <Grid columns={{minWidth: 280}} gap={4}>
+          <Grid columns={{minWidth: 280, max: 2, repeat: 'fit'}} gap={4}>
             <Card padding={4}>
               <VStack gap={2}>
                 <HStack gap={2} vAlign="center">
@@ -372,7 +372,6 @@ export function TrustAndStyleGuidePage({onNavigate}: PageProps) {
                   idKey="id"
                   isStriped
                   hasHover
-                  xstyle={styles.fullWidthTable}
                   columns={[
                     {key: 'system', header: 'App / Payment Rail'},
                     {key: 'profile', header: 'Configuration'},
