@@ -1,0 +1,253 @@
+{
+  "$schema": "https://deadbolttech.com.au/schemas/design-tokens.v2.json",
+  "brand": "Deadbolt Tech",
+  "themeName": "deadbolt-tech",
+  "paletteName": "Forensic Cobalt (Evolved Palette A)",
+  "colorMode": "dark-only",
+  "astryxBaseTheme": "@astryxdesign/theme-neutral@0.7.20",
+  "logoMark": "V2-C Dual-Scale Sliding Deadbolt Pin",
+  "tokens": {
+    "colors": {
+      "--color-background-body": {
+        "value": "#080C12",
+        "name": "Navy-Noir Lab Canvas",
+        "role": "Primary page background, hero ground, SVG cutout reference"
+      },
+      "--color-background-surface": {
+        "value": "#0E141E",
+        "name": "Deep Slate Surface",
+        "role": "Navigation shell, recessed section bands, light-ground mark primary ink"
+      },
+      "--color-background-card": {
+        "value": "#141A24",
+        "name": "Milled Graphite Panel",
+        "role": "Elevated cards, specification panels, drawers"
+      },
+      "--color-background-popover": {
+        "value": "#141A24",
+        "name": "Milled Graphite Popover",
+        "role": "Menus, tooltips, modal sheets"
+      },
+      "--color-background-muted": {
+        "value": "#1B2331",
+        "name": "Recessed Spec Well",
+        "role": "Inset code/SHA-256 blocks, secondary table headers, neutral badges"
+      },
+      "--color-text-primary": {
+        "value": "#DCE3EC",
+        "name": "Cold Titanium",
+        "role": "Primary headings, body copy, dark-lab D-housing & strike plate",
+        "contrastOnBody": "15.16:1",
+        "contrastOnCard": "13.50:1"
+      },
+      "--color-text-secondary": {
+        "value": "#94A3B8",
+        "name": "Telemetry Slate",
+        "role": "Metadata, subtitles, warranty notes, wordmark tagline",
+        "contrastOnBody": "7.64:1",
+        "contrastOnCard": "6.81:1"
+      },
+      "--color-text-disabled": {
+        "value": "#56657A",
+        "name": "Muted Slate",
+        "role": "Disabled control labels and inactive placeholders"
+      },
+      "--color-accent": {
+        "value": "#2563EB",
+        "name": "Forensic Cobalt",
+        "role": "Primary CTA button fills, active brand emphasis, V2 sliding bolt shaft",
+        "contrastWithOnAccent": "5.17:1",
+        "nonTextContrastOnBody": "3.67:1"
+      },
+      "--color-on-accent": {
+        "value": "#FFFFFF",
+        "name": "Pure White",
+        "role": "Foreground text and icons inside #2563EB accent controls"
+      },
+      "--color-accent-muted": {
+        "value": "#3B82F624",
+        "name": "Cobalt Wash (14% Alpha)",
+        "role": "Soft Cobalt badge and highlighted selection backgrounds"
+      },
+      "--color-text-accent": {
+        "value": "#60A5FA",
+        "name": "High-Legibility Cobalt Text",
+        "role": "Inline accent links, eyebrow labels, focus rings",
+        "contrastOnBody": "7.71:1",
+        "contrastOnCard": "6.87:1"
+      },
+      "--color-icon-accent": {
+        "value": "#3B82F6",
+        "name": "Electric Cobalt",
+        "role": "Primary accent icons and wordmark terminal period dot",
+        "contrastOnBody": "5.31:1"
+      },
+      "--color-info": {
+        "value": "#06B6D4",
+        "name": "Electric Cyan",
+        "role": "Network/telemetry accents, V2-C display bolt engagement tip",
+        "contrastWithOnInfo": "7.11:1"
+      },
+      "--color-info-muted": {
+        "value": "#06B6D424",
+        "name": "Cyan Wash (14% Alpha)",
+        "role": "Informational badge and banner surface"
+      },
+      "--color-text-info": {
+        "value": "#38BDF8",
+        "name": "Sky Cyan Telemetry",
+        "role": "High-contrast telemetry readouts, micro V2-C tip, link hover",
+        "contrastOnBody": "9.15:1"
+      },
+      "--color-on-info": {
+        "value": "#041E24",
+        "name": "Deep Abyss Ink",
+        "role": "Foreground text on solid #06B6D4 info fills"
+      },
+      "--color-on-info-muted": {
+        "value": "#67E8F9",
+        "name": "Ice Cyan",
+        "role": "Text inside --color-info-muted badges and banners"
+      },
+      "--color-success": {
+        "value": "#10B981",
+        "name": "Signal Emerald (Pass-Only)",
+        "role": "STRICTLY RESERVED for Verified Boot lock states, cryptographic attestation pass, and intact tamper-seal verification",
+        "contrastWithOnSuccess": "7.01:1"
+      },
+      "--color-success-muted": {
+        "value": "#10B98124",
+        "name": "Emerald Pass Wash (14% Alpha)",
+        "role": "Verified Boot pass badge and intact-seal banner background"
+      },
+      "--color-text-success": {
+        "value": "#34D399",
+        "name": "Signal Mint",
+        "role": "Verified Boot pass text and inline checksum match indicators",
+        "contrastOnBody": "10.19:1"
+      },
+      "--color-on-success": {
+        "value": "#041C14",
+        "name": "Deep Forest Ink",
+        "role": "Foreground text on solid #10B981 success fills"
+      },
+      "--color-on-success-muted": {
+        "value": "#6EE7B7",
+        "name": "Soft Signal Mint",
+        "role": "Foreground text inside --color-success-muted pass badges"
+      },
+      "--color-warning": {
+        "value": "#F59E0B",
+        "name": "Amber Caution",
+        "role": "B-Grade cosmetic disclosures and chain-of-custody alerts"
+      },
+      "--color-warning-muted": {
+        "value": "#F59E0B24",
+        "name": "Amber Wash (14% Alpha)",
+        "role": "Warning badge and Repair Mode notice surface"
+      },
+      "--color-text-warning": {
+        "value": "#FCD34D",
+        "name": "Warm Amber Text",
+        "role": "Warning label text on dark surfaces"
+      },
+      "--color-on-warning": {
+        "value": "#1F1300",
+        "name": "Dark Umber Ink",
+        "role": "Text on solid #F59E0B warning fills"
+      },
+      "--color-on-warning-muted": {
+        "value": "#FDE68A",
+        "name": "Pale Amber Text",
+        "role": "Text inside --color-warning-muted badges"
+      },
+      "--color-error": {
+        "value": "#EF4444",
+        "name": "Forensic Crimson",
+        "role": "Validation failures, broken tamper-seal warnings, API errors"
+      },
+      "--color-error-muted": {
+        "value": "#EF444424",
+        "name": "Crimson Wash (14% Alpha)",
+        "role": "Error banner and invalid field background"
+      },
+      "--color-text-error": {
+        "value": "#FCA5A5",
+        "name": "Rose Error Text",
+        "role": "Accessible error text on dark lab surfaces"
+      },
+      "--color-on-error": {
+        "value": "#230606",
+        "name": "Deep Crimson Ink",
+        "role": "Text on solid #EF4444 error fills"
+      },
+      "--color-on-error-muted": {
+        "value": "#FECACA",
+        "name": "Soft Rose Text",
+        "role": "Text inside --color-error-muted banners"
+      },
+      "--color-border": {
+        "value": "#243044",
+        "name": "Hairline Steel Divider",
+        "role": "1px structural card borders, table dividers, favicon tile rim"
+      },
+      "--color-border-emphasized": {
+        "value": "#475569",
+        "name": "Neutral Steel",
+        "role": "KEPT NEUTRAL so Astryx neutralTheme Switch and ProgressBar tracks stay muted slate instead of bright Cobalt"
+      },
+      "--color-border-control": {
+        "value": "#334155",
+        "name": "Control Slate Border",
+        "role": "Input frames, secondary button borders, unchecked switch track fallback"
+      }
+    },
+    "lightPrintExtensions": {
+      "logoLightHousing": "#0E141E",
+      "logoLightBoltShaft": "#2563EB",
+      "logoLightBoltTip": "#0891B2",
+      "monoDarkInk": "#080C12",
+      "monoLightInk": "#DCE3EC"
+    },
+    "focus": {
+      "--focus-outline-color": "#60A5FA",
+      "--focus-outline-width": "2px",
+      "--focus-outline-style": "solid",
+      "--focus-outline-offset": "3px"
+    },
+    "radii": {
+      "--radius-none": "0px",
+      "--radius-inner": "0.125rem",
+      "--radius-element": "0.25rem",
+      "--radius-container": "0.375rem",
+      "--radius-page": "0.5rem",
+      "--radius-favicon-tile": "18"
+    },
+    "motion": {
+      "fastMs": 90,
+      "mediumMs": 200,
+      "slowMs": 450,
+      "ratio": 0.75
+    },
+    "typography": {
+      "heading": {
+        "family": "'Barlow Condensed', sans-serif",
+        "weights": [600, 700, 800],
+        "letterSpacing": "0.03em"
+      },
+      "body": {
+        "family": "'Figtree', sans-serif",
+        "weights": [400, 500, 600, 700]
+      },
+      "code": {
+        "family": "'JetBrains Mono', monospace",
+        "weights": [400, 500, 600],
+        "features": ["tabular-nums"]
+      },
+      "scale": {
+        "basePx": 15,
+        "ratio": 1.24
+      }
+    }
+  }
+}

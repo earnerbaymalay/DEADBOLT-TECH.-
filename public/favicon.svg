@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" role="img" aria-label="Deadbolt Tech favicon">
+  <!-- Navy-Noir Lab Tile with Hairline Border -->
+  <rect x="2" y="2" width="116" height="116" rx="18" fill="#080C12" stroke="#243044" stroke-width="3"/>
+  <!-- Micro-Scale Optimized V2-C Sliding Deadbolt Pin (centered inside tile) -->
+  <g transform="translate(8.4 8.4) scale(0.86)">
+    <path
+      d="M12 25 L16 21 H52 A39 39 0 0 1 86.06 41 H73.91 A29 29 0 0 0 52 31 H22 L21 32 V88 L22 89 H52 A29 29 0 0 0 73.91 79 H86.06 A39 39 0 0 1 52 99 H16 L12 95 Z"
+      fill="#DCE3EC"
+    />
+    <path
+      d="M29 37 L31 35 H35 L37 37 V83 L35 85 H31 L29 83 Z"
+      fill="#DCE3EC"
+    />
+    <path
+      fill-rule="evenodd"
+      d="M44 48 L47 45 H80 V75 H47 L44 72 Z M58 53.5 A6.5 6.5 0 1 0 58 66.5 A6.5 6.5 0 0 0 63.6 63.25 H75 V56.75 H63.6 A6.5 6.5 0 0 0 58 53.5 Z"
+      fill="#2563EB"
+    />
+    <path
+      fill-rule="evenodd"
+      d="M80 45 H104 L108 49 V71 L104 75 H80 Z M88 51 V69 H95 V51 Z"
+      fill="#38BDF8"
+    />
+  </g>
+</svg>

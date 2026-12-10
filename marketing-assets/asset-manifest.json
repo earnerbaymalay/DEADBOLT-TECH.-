@@ -1,0 +1,530 @@
+{
+  "brand": "Deadbolt Tech",
+  "domain": "deadbolttech.com.au",
+  "palette": "Forensic Cobalt (Evolved Palette A)",
+  "logoMark": "V2-C Dual-Scale Sliding Deadbolt Pin",
+  "totalAssets": 51,
+  "allVerified": true,
+  "assets": [
+    {
+      "path": "public/favicon.svg",
+      "category": "web-icon-svg",
+      "format": "SVG",
+      "viewBox": "0 0 120 120",
+      "bytes": 1061,
+      "verified": true
+    },
+    {
+      "path": "public/assets/deadbolt-logo.svg",
+      "category": "logo-svg",
+      "format": "SVG",
+      "viewBox": "0 0 120 120",
+      "bytes": 1120,
+      "verified": true
+    },
+    {
+      "path": "public/assets/deadbolt-logo-mark-micro.svg",
+      "category": "logo-svg",
+      "format": "SVG",
+      "viewBox": "0 0 120 120",
+      "bytes": 1103,
+      "verified": true
+    },
+    {
+      "path": "public/assets/deadbolt-logo-light.svg",
+      "category": "logo-svg",
+      "format": "SVG",
+      "viewBox": "0 0 120 120",
+      "bytes": 965,
+      "verified": true
+    },
+    {
+      "path": "public/assets/deadbolt-logo-mono-light.svg",
+      "category": "logo-svg",
+      "format": "SVG",
+      "viewBox": "0 0 120 120",
+      "bytes": 870,
+      "verified": true
+    },
+    {
+      "path": "public/assets/deadbolt-logo-mono-dark.svg",
+      "category": "logo-svg",
+      "format": "SVG",
+      "viewBox": "0 0 120 120",
+      "bytes": 862,
+      "verified": true
+    },
+    {
+      "path": "public/assets/deadbolt-logo-wordmark.svg",
+      "category": "logo-svg",
+      "format": "SVG",
+      "viewBox": "0 0 590 140",
+      "bytes": 1518,
+      "verified": true
+    },
+    {
+      "path": "marketing-assets/boards/brand-exploration-v2-vs-palettes.png",
+      "category": "brand-board",
+      "format": "PNG",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 314662,
+      "mode": "RGB",
+      "verified": true
+    },
+    {
+      "path": "public/favicon.ico",
+      "category": "web-icon",
+      "format": "ICO",
+      "sizes": [
+        [
+          16,
+          16
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          48,
+          48
+        ]
+      ],
+      "bytes": 2565,
+      "verified": true
+    },
+    {
+      "path": "public/apple-touch-icon.png",
+      "category": "web-icon",
+      "format": "PNG",
+      "width": 180,
+      "height": 180,
+      "transparent": true,
+      "bytes": 4607,
+      "mode": "RGBA",
+      "verified": true
+    },
+    {
+      "path": "public/icon-192.png",
+      "category": "web-icon",
+      "format": "PNG",
+      "width": 192,
+      "height": 192,
+      "transparent": true,
+      "bytes": 4861,
+      "mode": "RGBA",
+      "verified": true
+    },
+    {
+      "path": "public/icon-512.png",
+      "category": "web-icon",
+      "format": "PNG",
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "bytes": 13202,
+      "mode": "RGBA",
+      "verified": true
+    },
+    {
+      "path": "public/assets/deadbolt-hero-hardware.jpg",
+      "category": "storefront-visual",
+      "format": "JPEG",
+      "width": 1280,
+      "height": 720,
+      "bytes": 159373,
+      "mode": "RGB",
+      "verified": true
+    },
+    {
+      "path": "public/assets/deadbolt-product-pixel.jpg",
+      "category": "storefront-visual",
+      "format": "JPEG",
+      "width": 960,
+      "height": 720,
+      "bytes": 102406,
+      "mode": "RGB",
+      "verified": true
+    },
+    {
+      "path": "public/assets/deadbolt-product-laptop-router.jpg",
+      "category": "storefront-visual",
+      "format": "JPEG",
+      "width": 960,
+      "height": 720,
+      "bytes": 112459,
+      "mode": "RGB",
+      "verified": true
+    },
+    {
+      "path": "public/assets/deadbolt-logo-sheet.jpg",
+      "category": "storefront-visual",
+      "format": "JPEG",
+      "width": 1280,
+      "height": 720,
+      "bytes": 116500,
+      "mode": "RGB",
+      "verified": true
+    },
+    {
+      "path": "public/assets/deadbolt-marketing-social-kit.jpg",
+      "category": "storefront-visual",
+      "format": "JPEG",
+      "width": 1280,
+      "height": 720,
+      "bytes": 132110,
+      "mode": "RGB",
+      "verified": true
+    },
+    {
+      "path": "public/assets/og-deadbolt-tech.png",
+      "category": "storefront-og",
+      "format": "PNG",
+      "width": 1200,
+      "height": 630,
+      "bytes": 240908,
+      "mode": "RGB",
+      "verified": true
+    },
+    {
+      "path": "marketing-assets/logos/deadbolt-v2-mark-dark-16.png",
+      "category": "logo-raster",
+      "format": "PNG",
+      "width": 16,
+      "height": 16,
+      "transparent": true,
+      "bytes": 420,
+      "mode": "RGBA",
+      "verified": true
+    },
+    {
+      "path": "marketing-assets/logos/deadbolt-v2-mark-dark-32.png",
+      "category": "logo-raster",
+      "format": "PNG",
+      "width": 32,
+      "height": 32,
+      "transparent": true,
+      "bytes": 684,
+      "mode": "RGBA",
+      "verified": true
+    },
+    {
+      "path": "marketing-assets/logos/deadbolt-v2-mark-dark-64.png",
+      "category": "logo-raster",
+      "format": "PNG",
+      "width": 64,
+      "height": 64,
+      "transparent": true,
+      "bytes": 1302,
+      "mode": "RGBA",
+      "verified": true
+    },
+    {
+      "path": "marketing-assets/logos/deadbolt-v2-mark-dark-128.png",
+      "category": "logo-raster",
+      "format": "PNG",
+      "width": 128,
+      "height": 128,
+      "transparent": true,
+      "bytes": 2354,
+      "mode": "RGBA",
+      "verified": true
+    },
+    {
+      "path": "marketing-assets/logos/deadbolt-v2-mark-dark-256.png",
+      "category": "logo-raster",
+      "format": "PNG",
+      "width": 256,
+      "height": 256,
+      "transparent": true,
+      "bytes": 4281,
+      "mode": "RGBA",
+      "verified": true
+    },
+    {
+      "path": "marketing-assets/logos/deadbolt-v2-mark-dark-512.png",
+      "category": "logo-raster",
+      "format": "PNG",
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "bytes": 9209,
+      "mode": "RGBA",
+      "verified": true
+    },
+    {
+      "path": "marketing-assets/logos/deadbolt-v2-mark-dark-1024.png",
+      "category": "logo-raster",
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024,
+      "transparent": true,
+      "bytes": 18517,
+      "mode": "RGBA",
+      "verified": true
+    },
+    {
+      "path": "marketing-assets/logos/deadbolt-v2-mark-light-64.png",
+      "category": "logo-raster",
+      "format": "PNG",
+      "width": 64,
+      "height": 64,
+      "transparent": true,
+      "bytes": 1265,
+      "mode": "RGBA",
+      "verified": true
+    },
+    {
+      "path": "marketing-assets/logos/deadbolt-v2-mark-light-256.png",
+      "category": "logo-raster",
+      "format": "PNG",
+      "width": 256,
+      "height": 256,
+      "transparent": true,
+      "bytes": 4236,
+      "mode": "RGBA",
+      "verified": true
+    },
+    {
+      "path": "marketing-assets/logos/deadbolt-v2-mark-light-512.png",
+      "category": "logo-raster",
+      "format": "PNG",
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "bytes": 9034,
+      "mode": "RGBA",
+      "verified": true
+    },
+    {
+      "path": "marketing-assets/logos/deadbolt-v2-mark-mono-light-512.png",
+      "category": "logo-raster",
+      "format": "PNG",
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "bytes": 9284,
+      "mode": "RGBA",
+      "verified": true
+    },
+    {
+      "path": "marketing-assets/logos/deadbolt-v2-mark-mono-dark-512.png",
+      "category": "logo-raster",
+      "format": "PNG",
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "bytes": 8951,
+      "mode": "RGBA",
+      "verified": true
+    },
+    {
+      "path": "marketing-assets/logos/deadbolt-v2-wordmark-dark-1600x400.png",
+      "category": "logo-wordmark",
+      "format": "PNG",
+      "width": 1600,
+      "height": 400,
+      "bytes": 31189,
+      "mode": "RGB",
+      "verified": true
+    },
+    {
+      "path": "marketing-assets/logos/deadbolt-v2-wordmark-light-1600x400.png",
+      "category": "logo-wordmark",
+      "format": "PNG",
+      "width": 1600,
+      "height": 400,
+      "bytes": 30939,
+      "mode": "RGB",
+      "verified": true
+    },
+    {
+      "path": "marketing-assets/logos/deadbolt-v2-brand-sheet-1280x720.png",
+      "category": "brand-board",
+      "format": "PNG",
+      "width": 1280,
+      "height": 720,
+      "bytes": 124875,
+      "mode": "RGB",
+      "verified": true
+    },
+    {
+      "path": "marketing-assets/banners/website-hero-1920x640.png",
+      "category": "banner",
+      "format": "PNG",
+      "width": 1920,
+      "height": 640,
+      "bytes": 334900,
+      "mode": "RGB",
+      "verified": true
+    },
+    {
+      "path": "marketing-assets/banners/og-share-1200x630.png",
+      "category": "banner",
+      "format": "PNG",
+      "width": 1200,
+      "height": 630,
+      "bytes": 240908,
+      "mode": "RGB",
+      "verified": true
+    },
+    {
+      "path": "marketing-assets/banners/youtube-channel-art-2560x1440.png",
+      "category": "banner",
+      "format": "PNG",
+      "width": 2560,
+      "height": 1440,
+      "safeZone": "1546x423 centered",
+      "bytes": 751879,
+      "mode": "RGB",
+      "verified": true
+    },
+    {
+      "path": "marketing-assets/banners/twitter-x-header-1500x500.png",
+      "category": "banner",
+      "format": "PNG",
+      "width": 1500,
+      "height": 500,
+      "bytes": 201408,
+      "mode": "RGB",
+      "verified": true
+    },
+    {
+      "path": "marketing-assets/banners/linkedin-company-cover-1128x191.png",
+      "category": "banner",
+      "format": "PNG",
+      "width": 1128,
+      "height": 191,
+      "bytes": 74308,
+      "mode": "RGB",
+      "verified": true
+    },
+    {
+      "path": "marketing-assets/banners/linkedin-banner-1584x396.png",
+      "category": "banner",
+      "format": "PNG",
+      "width": 1584,
+      "height": 396,
+      "bytes": 177519,
+      "mode": "RGB",
+      "verified": true
+    },
+    {
+      "path": "marketing-assets/banners/facebook-cover-820x312.png",
+      "category": "banner",
+      "format": "PNG",
+      "width": 820,
+      "height": 312,
+      "bytes": 98146,
+      "mode": "RGB",
+      "verified": true
+    },
+    {
+      "path": "marketing-assets/banners/social-square-1080x1080.png",
+      "category": "banner",
+      "format": "PNG",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 346365,
+      "mode": "RGB",
+      "verified": true
+    },
+    {
+      "path": "marketing-assets/campaigns/yt-thumb-a-zero-access-repair-1280x720.png",
+      "category": "campaign-visual",
+      "format": "PNG",
+      "width": 1280,
+      "height": 720,
+      "bytes": 246804,
+      "mode": "RGB",
+      "verified": true
+    },
+    {
+      "path": "marketing-assets/campaigns/yt-thumb-b-verified-boot-hash-1280x720.png",
+      "category": "campaign-visual",
+      "format": "PNG",
+      "width": 1280,
+      "height": 720,
+      "bytes": 256115,
+      "mode": "RGB",
+      "verified": true
+    },
+    {
+      "path": "marketing-assets/campaigns/yt-thumb-c-travel-wireguard-router-1280x720.png",
+      "category": "campaign-visual",
+      "format": "PNG",
+      "width": 1280,
+      "height": 720,
+      "bytes": 254537,
+      "mode": "RGB",
+      "verified": true
+    },
+    {
+      "path": "marketing-assets/campaigns/community-launch-proof-card-1200x675.png",
+      "category": "campaign-visual",
+      "format": "PNG",
+      "width": 1200,
+      "height": 675,
+      "bytes": 183433,
+      "mode": "RGB",
+      "verified": true
+    },
+    {
+      "path": "marketing-assets/tamper-seal-insert-card.html",
+      "category": "print-collateral-html",
+      "format": "HTML",
+      "paper": "A6 (105x148mm)",
+      "bytes": 15140,
+      "verified": true
+    },
+    {
+      "path": "marketing-assets/print/tamper-seal-insert-card-a6.png",
+      "category": "print-collateral-raster",
+      "format": "PNG",
+      "width": 1240,
+      "height": 1748,
+      "dpi": 300,
+      "bytes": 240762,
+      "mode": "RGB",
+      "verified": true
+    },
+    {
+      "path": "marketing-assets/tamper-seal-strip-85x22.html",
+      "category": "print-collateral-html",
+      "format": "HTML",
+      "paper": "85x22mm Seal Strip",
+      "bytes": 8464,
+      "verified": true
+    },
+    {
+      "path": "marketing-assets/print/tamper-seal-strip-85x22.png",
+      "category": "print-collateral-raster",
+      "format": "PNG",
+      "width": 1004,
+      "height": 260,
+      "dpi": 300,
+      "bytes": 28453,
+      "mode": "RGB",
+      "verified": true
+    },
+    {
+      "path": "marketing-assets/chain-of-custody-manifest.html",
+      "category": "print-collateral-html",
+      "format": "HTML",
+      "paper": "A5 (148x210mm)",
+      "bytes": 17294,
+      "verified": true
+    },
+    {
+      "path": "marketing-assets/print/chain-of-custody-manifest-a5.png",
+      "category": "print-collateral-raster",
+      "format": "PNG",
+      "width": 1748,
+      "height": 2480,
+      "dpi": 300,
+      "bytes": 429392,
+      "mode": "RGB",
+      "verified": true
+    }
+  ]
+}

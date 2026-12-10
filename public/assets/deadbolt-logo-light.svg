@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" role="img" aria-label="Deadbolt Tech V2 Sliding Deadbolt Pin light-ground mark">
+  <!-- Deep Navy Milled D-Housing -->
+  <path
+    d="M14 26 L18 22 H52 A38 38 0 0 1 86 43 H76.72 A30 30 0 0 0 52 30 H24 L22 32 V88 L24 90 H52 A30 30 0 0 0 76.72 77 H86 A38 38 0 0 1 52 98 H18 L14 94 Z"
+    fill="#0E141E"
+  />
+  <!-- Vertical Strike Plate -->
+  <path
+    d="M28 38 L30 36 H34 L36 38 V82 L34 84 H30 L28 82 Z"
+    fill="#0E141E"
+  />
+  <!-- Cobalt Bolt Shaft -->
+  <path
+    fill-rule="evenodd"
+    d="M42 50 L45 47 H80 V73 H45 L42 70 Z M57 54.5 A5.5 5.5 0 1 0 57 65.5 A5.5 5.5 0 0 0 61.9 62.5 H75 V57.5 H61.9 A5.5 5.5 0 0 0 57 54.5 Z"
+    fill="#2563EB"
+  />
+  <!-- Deep Cyan Engagement Tip (#0891B2 for AA contrast on light paper/invoices) -->
+  <path
+    fill-rule="evenodd"
+    d="M80 47 H102 L106 51 V69 L102 73 H80 Z M86 53 V67 H90 V53 Z M94 53 V67 H98 V53 Z"
+    fill="#0891B2"
+  />
+</svg>

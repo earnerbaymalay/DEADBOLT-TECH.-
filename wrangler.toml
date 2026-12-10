@@ -1,0 +1,19 @@
+# Cloudflare Pages configuration for Deadbolt Tech
+# Free Tier: unlimited static bandwidth, 500 builds/mo, commercial use allowed.
+# Pages Functions (/functions/api/intake.ts) run on Cloudflare Workers Free Tier (100,000 req/day).
+
+name = "deadbolt-tech"
+compatibility_date = "2025-12-01"
+pages_build_output_dir = "dist"
+
+[vars]
+PUBLIC_SITE_URL = "https://deadbolttech.com.au"
+PUBLIC_CONTACT_EMAIL = "bench@deadbolttech.com.au"
+PUBLIC_PAYID_HANDLE = "pay@deadbolttech.com.au"
+
+# Configure sensitive secrets in Cloudflare Dashboard -> Pages -> Settings -> Environment Variables
+# (never commit secrets to wrangler.toml):
+# - TURNSTILE_SECRET_KEY   (optional: Cloudflare Turnstile anti-spam verification)
+# - INTAKE_WEBHOOK_URL     (optional: Signal/Matrix/Discord/Slack/Zapier intake notification webhook)
+# - RESEND_API_KEY         (optional: Resend transactional email API key, 100 emails/day free)
+# - INTAKE_TO_EMAIL        (optional: destination inbox for quote/repair intake)
