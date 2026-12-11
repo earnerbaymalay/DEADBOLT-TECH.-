@@ -1,18 +1,18 @@
-# Deadbolt Tech Autonomous Marketing Campaign Pack (2026-12-10)
+# Deadbolt Tech Autonomous Marketing Campaign Pack (2026-12-11)
 
 Generated automatically from live catalog & AU compatibility data (`deadbolttech.com.au`).
 
 ## 1. Community Proof Drop (Reddit / Lemmy / Whirlpool)
-**Headline:** Australian Bench Test (2026-12-10): 10/10 AU Banking & myGov Apps Verified on Relocked GrapheneOS
+**Headline:** Australian Bench Test (2026-12-11): 10/10 AU Banking & myGov Apps Verified on Relocked GrapheneOS
 
-We just completed our 2026-12-10 Melbourne ESD lab bench pass on Google Pixel 9 Pro (GrapheneOS) (Titan M2 Verified Boot relocked, MTE active).
+We just completed our 2026-12-11 Melbourne ESD lab bench pass on Google Pixel 9 Pro (GrapheneOS) (Titan M2 Verified Boot relocked, MTE active).
 - Verified PASS inside an isolated secondary AU Banking profile: CommBank, NAB, ANZ Plus, Westpac, Up/Macquarie, myGov/myID, Medicare, Service NSW/Vic.
 - Zero-Access OEM Repairs (Pixel 9 Pro OEM LTPO OLED from $349 AUD): Android/GrapheneOS Repair Mode only — we never ask for your PIN.
 - Every mail-in dispatch ships Australia-wide in an unbranded AusPost Express satchel with a serialized 85x22mm void-evident seal.
 Full compatibility matrix & SHA-256 verification guide: https://deadbolttech.com.au/?view=docs&doc=au-banking
 
 ## 2. 30-Second YouTube / Shorts Teardown Script
-**Title:** Zero-Access Pixel 9 Pro Repair — Why We NEVER Ask For Your Passcode (2026-12-10)
+**Title:** Zero-Access Pixel 9 Pro Repair — Why We NEVER Ask For Your Passcode (2026-12-11)
 - 00-05s: Macro shot of Pixel 9 Pro thermal bezel release at 78C. Hook: "Why does your local phone shop ask for your PIN just to replace a cracked screen?"
 - 05-15s: Show GrapheneOS / Android Repair Mode lock + serialized 85x22mm void-evident tamper seal strip.
 - 15-24s: OEM LTPO OLED swap & die-cut IP68 gasket reseal ($349 AUD GST incl., 12-month ACL warranty).

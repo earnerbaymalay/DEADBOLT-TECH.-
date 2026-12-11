@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T13:29:03.899Z",
+  "generatedAt": "2026-12-11T19:12:48.920Z",
   "brand": "DEADBOLT TECH.",
   "domain": "https://deadbolttech.com.au",
   "channels": {
@@ -10,11 +10,11 @@
         "r/AusTech",
         "lemmy.world/c/privacy"
       ],
-      "headline": "Australian Bench Test (2026-12-10): 10/10 AU Banking & myGov Apps Verified on Relocked GrapheneOS",
-      "body": "We just completed our 2026-12-10 Melbourne ESD lab bench pass on Google Pixel 9 Pro (GrapheneOS) (Titan M2 Verified Boot relocked, MTE active).\n- Verified PASS inside an isolated secondary AU Banking profile: CommBank, NAB, ANZ Plus, Westpac, Up/Macquarie, myGov/myID, Medicare, Service NSW/Vic.\n- Zero-Access OEM Repairs (Pixel 9 Pro OEM LTPO OLED from $349 AUD): Android/GrapheneOS Repair Mode only — we never ask for your PIN.\n- Every mail-in dispatch ships Australia-wide in an unbranded AusPost Express satchel with a serialized 85x22mm void-evident seal.\nFull compatibility matrix & SHA-256 verification guide: https://deadbolttech.com.au/?view=docs&doc=au-banking"
+      "headline": "Australian Bench Test (2026-12-11): 10/10 AU Banking & myGov Apps Verified on Relocked GrapheneOS",
+      "body": "We just completed our 2026-12-11 Melbourne ESD lab bench pass on Google Pixel 9 Pro (GrapheneOS) (Titan M2 Verified Boot relocked, MTE active).\n- Verified PASS inside an isolated secondary AU Banking profile: CommBank, NAB, ANZ Plus, Westpac, Up/Macquarie, myGov/myID, Medicare, Service NSW/Vic.\n- Zero-Access OEM Repairs (Pixel 9 Pro OEM LTPO OLED from $349 AUD): Android/GrapheneOS Repair Mode only — we never ask for your PIN.\n- Every mail-in dispatch ships Australia-wide in an unbranded AusPost Express satchel with a serialized 85x22mm void-evident seal.\nFull compatibility matrix & SHA-256 verification guide: https://deadbolttech.com.au/?view=docs&doc=au-banking"
     },
     "youtubeShortTeardownScript": {
-      "title": "Zero-Access Pixel 9 Pro Repair — Why We NEVER Ask For Your Passcode (2026-12-10)",
+      "title": "Zero-Access Pixel 9 Pro Repair — Why We NEVER Ask For Your Passcode (2026-12-11)",
       "durationSec": 30,
       "beats": [
         "00-05s: Macro shot of Pixel 9 Pro thermal bezel release at 78C. Hook: \"Why does your local phone shop ask for your PIN just to replace a cracked screen?\"",
