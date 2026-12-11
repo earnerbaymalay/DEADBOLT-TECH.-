@@ -44,10 +44,13 @@ jobs:
             public/deadbolt-tech-unit-economics-plan.pdf
 
       - name: Sync stop-loss rules to ad automation webhook (optional)
-        if: ${{ secrets.AD_GUARDRAIL_WEBHOOK_URL != '' }}
         env:
           WEBHOOK_URL: ${{ secrets.AD_GUARDRAIL_WEBHOOK_URL }}
         run: |
-          curl -fsSL -X POST "$WEBHOOK_URL" \
-            -H "Content-Type: application/json" \
-            --data-binary "@marketing/ad-rules/latest-budget-guardrails.json"
+          if [ -n "$WEBHOOK_URL" ]; then
+            curl -fsSL -X POST "$WEBHOOK_URL" \
+              -H "Content-Type: application/json" \
+              --data-binary "@marketing/ad-rules/latest-budget-guardrails.json"
+          else
+            echo "::notice::AD_GUARDRAIL_WEBHOOK_URL secret not set — skipping webhook sync."
+          fi

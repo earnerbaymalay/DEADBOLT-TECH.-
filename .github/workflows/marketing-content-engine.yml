@@ -36,13 +36,16 @@ jobs:
           path: marketing/campaigns/
 
       - name: Dispatch to external scheduler webhook (optional)
-        if: ${{ secrets.MARKETING_WEBHOOK_URL != '' }}
         env:
           WEBHOOK_URL: ${{ secrets.MARKETING_WEBHOOK_URL }}
         run: |
-          curl -fsSL -X POST "$WEBHOOK_URL" \
-            -H "Content-Type: application/json" \
-            --data-binary "@marketing/campaigns/latest-campaign-pack.json"
+          if [ -n "$WEBHOOK_URL" ]; then
+            curl -fsSL -X POST "$WEBHOOK_URL" \
+              -H "Content-Type: application/json" \
+              --data-binary "@marketing/campaigns/latest-campaign-pack.json"
+          else
+            echo "::notice::MARKETING_WEBHOOK_URL secret not set — skipping scheduler webhook."
+          fi
 
       - name: Commit updated campaign pack
         run: |
