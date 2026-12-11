@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://deadbolttech.com.au/sitemap.xml

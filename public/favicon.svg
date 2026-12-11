@@ -1,41 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" fill="none">
-  <defs>
-    <linearGradient id="dbt-ti" x1="34" y1="24" x2="188" y2="196" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#EFF4FA" />
-      <stop offset="30%" stop-color="#C8D3E1" />
-      <stop offset="58%" stop-color="#94A3B8" />
-      <stop offset="84%" stop-color="#DCE3EC" />
-      <stop offset="100%" stop-color="#7C8CA1" />
-    </linearGradient>
-    <linearGradient id="dbt-rec" x1="48" y1="40" x2="174" y2="180" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0C121C" />
-      <stop offset="100%" stop-color="#16202F" />
-    </linearGradient>
-    <linearGradient id="dbt-bolt" x1="20" y1="110" x2="182" y2="110" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#1D4ED8" />
-      <stop offset="48%" stop-color="#2563EB" />
-      <stop offset="78%" stop-color="#3B82F6" />
-      <stop offset="100%" stop-color="#06B6D4" />
-    </linearGradient>
-  </defs>
-  <!-- Dark Navy-Noir Backing Plate for Contrast in Light/Dark Browser Tabs -->
-  <rect x="6" y="6" width="208" height="208" rx="34" fill="#080C12" stroke="#243042" stroke-width="6" />
-  <!-- Milled Titanium D-Shaped Housing -->
-  <path d="M 46 32 H 116 C 160 32 188 64 188 110 C 188 156 160 188 116 188 H 46 C 40.5 188 36 183.5 36 178 V 42 C 36 36.5 40.5 32 46 32 Z" fill="url(#dbt-ti)" />
-  <path d="M 54 46 H 114 C 148 46 172 72 172 110 C 172 148 148 174 114 174 H 54 C 51 174 49 172 49 169 V 51 C 49 48 51 46 54 46 Z" fill="url(#dbt-rec)" />
-  <!-- Horizontal Bolt Guide Track -->
-  <rect x="36" y="88" width="152" height="44" rx="2" fill="#090E16" />
-  <!-- Cobalt-to-Cyan Sliding Deadbolt Cylinder (Locked) -->
-  <rect x="24" y="92" width="148" height="36" rx="4" fill="url(#dbt-bolt)" />
-  <path d="M 164 92 H 174 L 182 99 V 121 L 174 128 H 164 V 92 Z" fill="#06B6D4" />
-  <!-- Micro-Etched Bolt Notches -->
-  <g stroke="#080C12" stroke-opacity="0.6" stroke-width="4" stroke-linecap="round">
-    <line x1="44" y1="99" x2="44" y2="121" />
-    <line x1="56" y1="99" x2="56" y2="121" />
-    <line x1="68" y1="99" x2="68" y2="121" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" role="img" aria-label="Deadbolt Tech favicon">
+  <!-- Navy-Noir Lab Tile with Hairline Border -->
+  <rect x="2" y="2" width="116" height="116" rx="18" fill="#080C12" stroke="#243044" stroke-width="3"/>
+  <!-- Micro-Scale Optimized V2-C Sliding Deadbolt Pin (centered inside tile) -->
+  <g transform="translate(8.4 8.4) scale(0.86)">
+    <path
+      d="M12 25 L16 21 H52 A39 39 0 0 1 86.06 41 H73.91 A29 29 0 0 0 52 31 H22 L21 32 V88 L22 89 H52 A29 29 0 0 0 73.91 79 H86.06 A39 39 0 0 1 52 99 H16 L12 95 Z"
+      fill="#DCE3EC"
+    />
+    <path
+      d="M29 37 L31 35 H35 L37 37 V83 L35 85 H31 L29 83 Z"
+      fill="#DCE3EC"
+    />
+    <path
+      fill-rule="evenodd"
+      d="M44 48 L47 45 H80 V75 H47 L44 72 Z M58 53.5 A6.5 6.5 0 1 0 58 66.5 A6.5 6.5 0 0 0 63.6 63.25 H75 V56.75 H63.6 A6.5 6.5 0 0 0 58 53.5 Z"
+      fill="#2563EB"
+    />
+    <path
+      fill-rule="evenodd"
+      d="M80 45 H104 L108 49 V71 L104 75 H80 Z M88 51 V69 H95 V51 Z"
+      fill="#38BDF8"
+    />
   </g>
-  <!-- Keyhole Aperture -->
-  <circle cx="114" cy="108" r="16" fill="#141A24" stroke="#DCE3EC" stroke-width="3.5" />
-  <circle cx="114" cy="104" r="6" fill="#080C12" />
-  <path d="M 111 107 L 117 107 L 119 119 H 109 L 111 107 Z" fill="#080C12" />
 </svg>

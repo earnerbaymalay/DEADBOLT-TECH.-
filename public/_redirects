@@ -1,1 +1,7 @@
+# Cloudflare Pages redirects & SPA fallback
+# Note: /api/* requests are automatically routed to /functions/api/* by Cloudflare Pages.
+
+/grapheneos /phones 301
+/repairs /repair 301
+/about /trust 301
 /* /index.html 200
