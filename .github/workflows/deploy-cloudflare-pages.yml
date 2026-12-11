@@ -1,4 +1,4 @@
-name: Deploy Deadbolt Tech to Cloudflare Pages
+name: Deploy Deadbolt Tech to Cloudflare Pages & GitHub Pages
 
 on:
   push:
@@ -11,12 +11,19 @@ on:
       - main
   workflow_dispatch:
 
+permissions:
+  contents: read
+  deployments: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-deploy
+  cancel-in-progress: false
+
 jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
-    permissions:
-      contents: read
-      deployments: write
 
     steps:
       - name: Checkout repository
@@ -34,7 +41,7 @@ jobs:
       - name: Typecheck
         run: npx tsc --noEmit
 
-      - name: Build production bundle
+      - name: Build production bundle (Cloudflare Pages root)
         run: npm run build
 
       - name: Check Cloudflare deploy credentials
@@ -47,7 +54,7 @@ jobs:
             echo "configured=true" >> "$GITHUB_OUTPUT"
           else
             echo "configured=false" >> "$GITHUB_OUTPUT"
-            echo "::notice::CLOUDFLARE_API_TOKEN and/or CLOUDFLARE_ACCOUNT_ID secrets are not set yet — skipping Cloudflare Pages deploy (build & typecheck passed). Add both secrets under Settings -> Secrets and variables -> Actions to enable live deploys."
+            echo "::notice::CLOUDFLARE_API_TOKEN and/or CLOUDFLARE_ACCOUNT_ID secrets are not set yet — skipping Cloudflare Pages deploy."
           fi
 
       - name: Publish to Cloudflare Pages
@@ -57,3 +64,36 @@ jobs:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           command: pages deploy dist --project-name=deadbolt-tech
+
+      - name: Build production bundle (GitHub Pages subpath)
+        if: github.event_name != 'pull_request'
+        env:
+          VITE_BASE_PATH: /${{ github.event.repository.name }}/
+        run: |
+          npm run build
+          cp dist/index.html dist/404.html
+          touch dist/.nojekyll
+
+      - name: Configure GitHub Pages
+        if: github.event_name != 'pull_request'
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
+      - name: Upload GitHub Pages artifact
+        if: github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy-github-pages:
+    needs: build-and-deploy
+    if: github.event_name != 'pull_request'
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

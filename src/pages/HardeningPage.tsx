@@ -141,7 +141,7 @@ export function HardeningPage({onAddToCart, onNavigate}: PageProps) {
             <Card padding={0}>
               <AspectRatio ratio={4 / 3} fit="cover">
                 <img
-                  src="/assets/deadbolt-product-laptop-router.jpg"
+                  src={`${import.meta.env.BASE_URL}assets/deadbolt-product-laptop-router.jpg`}
                   alt="Hardened ThinkPad laptop and pre-configured WireGuard travel router"
                 />
               </AspectRatio>

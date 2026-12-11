@@ -40,7 +40,12 @@ function getPageFromLocation(): PageId {
     new URLSearchParams(window.location.search).get('page'),
   );
   if (queryPage) return queryPage;
-  const pathPage = resolvePageFromString(window.location.pathname);
+  const base = (import.meta.env.BASE_URL || '/').replace(/\/+$/, '');
+  const pathname =
+    base && window.location.pathname.startsWith(base)
+      ? window.location.pathname.slice(base.length)
+      : window.location.pathname;
+  const pathPage = resolvePageFromString(pathname);
   return pathPage ?? 'home';
 }
 

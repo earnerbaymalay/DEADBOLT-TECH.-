@@ -177,7 +177,7 @@ export function HomePage({onNavigate}: PageProps) {
             <Card padding={0}>
               <AspectRatio ratio={16 / 9} fit="cover">
                 <img
-                  src="/assets/deadbolt-hero-hardware.jpg"
+                  src={`${import.meta.env.BASE_URL}assets/deadbolt-hero-hardware.jpg`}
                   alt="Deadbolt Tech sovereign hardware bench featuring Pixel GrapheneOS handset, hardened ThinkPad, and travel router"
                 />
               </AspectRatio>

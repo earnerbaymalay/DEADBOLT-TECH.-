@@ -203,7 +203,7 @@ export function PhonesPage({onAddToCart, onNavigate}: PageProps) {
             <Card padding={0}>
               <AspectRatio ratio={4 / 3} fit="cover">
                 <img
-                  src="/assets/deadbolt-product-pixel.jpg"
+                  src={`${import.meta.env.BASE_URL}assets/deadbolt-product-pixel.jpg`}
                   alt="Deadbolt Tech GrapheneOS Pixel handset with Titan M2 verified boot and tamper-evident seal"
                 />
               </AspectRatio>

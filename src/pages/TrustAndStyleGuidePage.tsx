@@ -493,7 +493,7 @@ export function TrustAndStyleGuidePage({onNavigate}: PageProps) {
                     <HStack gap={4} vAlign="center" wrap="wrap">
                       <HStack gap={2} vAlign="center">
                         <img
-                          src="/favicon.svg"
+                          src={`${import.meta.env.BASE_URL}favicon.svg`}
                           width={16}
                           height={16}
                           alt="16px Deadbolt Tech V2-C favicon preview"
@@ -504,7 +504,7 @@ export function TrustAndStyleGuidePage({onNavigate}: PageProps) {
                       </HStack>
                       <HStack gap={2} vAlign="center">
                         <img
-                          src="/assets/deadbolt-logo-mark-micro.svg"
+                          src={`${import.meta.env.BASE_URL}assets/deadbolt-logo-mark-micro.svg`}
                           width={32}
                           height={32}
                           alt="32px Deadbolt Tech V2-C micro mark preview"
