@@ -269,7 +269,7 @@ export function HardeningPage({onAddToCart, onNavigate}: PageProps) {
 
               <VStack gap={2}>
                 <Text type="code" size="xsm" weight="bold" color="secondary">
-                  INCLUDED LAB CHECKS
+                  INCLUDED BENCH CHECKS
                 </Text>
                 {activeLaptop.checks.map((check) => (
                   <HStack key={check} gap={2} vAlign="start">

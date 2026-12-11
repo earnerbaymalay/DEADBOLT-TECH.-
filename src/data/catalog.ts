@@ -20,7 +20,7 @@ export const BRAND = {
   subTagline: 'Verifiable Endpoints. Zero Telemetry.',
   repairPromise: 'Locked to you. Sealed in transit. Repaired without your passcode.',
   abnNote:
-    '100% Australian Online Sovereign Mail-In Lab (AusPost Express Tamper-Sealed)',
+    '100% Australian Online Mail-In Privacy Hardware & Repair (AusPost Express Tamper-Sealed)',
 } as const;
 
 export const GRADES: Record<DeviceGrade, GradeInfo> = {
@@ -85,7 +85,7 @@ export const PHONE_MODELS: PhoneModel[] = [
     highlights: [
       'GrapheneOS verified boot + per-app network/sensor toggles',
       '12 GB RAM for isolated work & banking profiles',
-      'AusPost Express tamper-evident seal from lab to door',
+      'AusPost Express tamper-evident seal from bench to door',
     ],
   },
   {

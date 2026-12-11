@@ -459,7 +459,7 @@ export function RepairPage({onAddToCart, onNavigate}: PageProps) {
               Device: {deviceModelInput || activeService.deviceCategory}
             </Text>
             <Text type="supporting" color="secondary">
-              Lab Turnaround: {activeService.turnaround}
+              Bench Turnaround: {activeService.turnaround}
             </Text>
 
             <Divider />

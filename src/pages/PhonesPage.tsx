@@ -103,7 +103,7 @@ export function PhonesPage({onAddToCart, onNavigate}: PageProps) {
           </HStack>
           <Heading level={1}>Encrypted Pixels Catalog</Heading>
           <Text type="body" color="secondary">
-            Every handset ships from our Australian lab with a serialized
+            Every handset ships from our Australian mail-in workshop with a serialized
             AusPost Express tamper-evident seal (DBT-AU-YYYYMMDD-XXXX), Titan M2
             verified boot hash card, and 12–24 month ACL warranty.
           </Text>
@@ -243,7 +243,7 @@ export function PhonesPage({onAddToCart, onNavigate}: PageProps) {
 
             <VStack gap={2}>
               <Text type="code" size="xsm" weight="bold" color="secondary">
-                FORENSIC SPEC HIGHLIGHTS
+                HARDWARE &amp; SECURITY SPECS
               </Text>
               {activeModel.highlights.map((item) => (
                 <HStack key={item} gap={2} vAlign="start">

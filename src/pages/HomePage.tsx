@@ -106,9 +106,9 @@ const MAIL_IN_STEPS = [
   },
   {
     step: '03',
-    title: 'Forensic Lab Provisioning',
+    title: 'Zero-Access Bench Work',
     detail:
-      'Clean-room GrapheneOS flash, LUKS2/TPM2 sealing, or OEM repair in Repair Mode—never requesting your user unlock PIN.',
+      'Official GrapheneOS flash, LUKS2/TPM2 sealing, or OEM repair in Repair Mode on an ESD-safe bench—never requesting your user unlock PIN.',
   },
   {
     step: '04',

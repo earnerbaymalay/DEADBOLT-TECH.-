@@ -14,11 +14,11 @@ export const NAV_ITEMS: ReadonlyArray<{
   href: string;
   label: string;
 }> = [
-  {id: 'home', href: '/', label: 'Lab Overview'},
+  {id: 'home', href: '/', label: 'Home'},
   {id: 'phones', href: '/phones', label: 'Encrypted Phones'},
   {id: 'hardening', href: '/hardening', label: 'Hardening & Network'},
   {id: 'repair', href: '/repair', label: 'Zero-Access Repair'},
-  {id: 'trust', href: '/trust', label: 'Trust & Style Guide'},
+  {id: 'trust', href: '/trust', label: 'Trust & Verification'},
 ];
 
 interface SiteHeaderProps {
@@ -45,7 +45,7 @@ export function SiteHeader({
     <TopNav
       label="Primary navigation"
       heading={
-        <Link href="/" label="Deadbolt Tech — Lab Overview">
+        <Link href="/" label="Deadbolt Tech — Home">
           <DeadboltLogo size="sm" showTagline={!isCompact} />
         </Link>
       }
@@ -59,7 +59,7 @@ export function SiteHeader({
       ))}
       endContent={
         <HStack gap={2} vAlign="center">
-          {!isCompact && <Badge variant="info" label="AU MAIL-IN LAB" />}
+          {!isCompact && <Badge variant="info" label="AU MAIL-IN" />}
           <Button
             label={quoteLabel}
             size="md"
