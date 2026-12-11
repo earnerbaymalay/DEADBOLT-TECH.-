@@ -4,7 +4,18 @@
  * and custom SMB/network security quotes on the Workers Free Tier.
  */
 
+interface D1PreparedStatement {
+  bind(...values: unknown[]): D1PreparedStatement;
+  run(): Promise<unknown>;
+}
+
+interface D1Database {
+  prepare(query: string): D1PreparedStatement;
+  exec(query: string): Promise<unknown>;
+}
+
 interface Env {
+  DB?: D1Database;
   TURNSTILE_SECRET_KEY?: string;
   INTAKE_WEBHOOK_URL?: string;
   RESEND_API_KEY?: string;
@@ -149,6 +160,34 @@ export async function onRequestPost(context: PagesContext): Promise<Response> {
     notes: payload.notes?.trim() || '',
     items: Array.isArray(payload.items) ? payload.items : [],
   };
+
+  if (env.DB) {
+    try {
+      await env.DB.exec(
+        'CREATE TABLE IF NOT EXISTS intakes (reference_id TEXT PRIMARY KEY, received_at TEXT NOT NULL, pillar TEXT NOT NULL, customer_name TEXT NOT NULL, contact_email TEXT NOT NULL, state_or_postcode TEXT, device_model TEXT NOT NULL, service_requested TEXT NOT NULL, grade_or_condition TEXT, zero_access_ack INTEGER NOT NULL, notes TEXT, items_json TEXT)',
+      );
+      await env.DB.prepare(
+        'INSERT INTO intakes (reference_id, received_at, pillar, customer_name, contact_email, state_or_postcode, device_model, service_requested, grade_or_condition, zero_access_ack, notes, items_json) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
+      )
+        .bind(
+          record.referenceId,
+          record.receivedAt,
+          record.pillar,
+          record.customerName,
+          record.contactEmail,
+          record.stateOrPostcode,
+          record.deviceModel,
+          record.serviceRequested,
+          record.gradeOrCondition,
+          record.zeroAccessAcknowledged ? 1 : 0,
+          record.notes,
+          JSON.stringify(record.items),
+        )
+        .run();
+    } catch {
+      // Non-blocking: fall through to webhook/email notification if D1 write fails.
+    }
+  }
 
   if (env.INTAKE_WEBHOOK_URL) {
     try {

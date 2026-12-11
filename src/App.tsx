@@ -1,18 +1,31 @@
-import {useCallback, useEffect, useMemo, useState, type ComponentProps} from 'react';
+import {lazy, Suspense, useCallback, useEffect, useMemo, useState, type ComponentProps} from 'react';
 import {AppShell} from '@astryxdesign/core/AppShell';
 import {Layout, LayoutContent, VStack} from '@astryxdesign/core/Layout';
 import {LinkProvider} from '@astryxdesign/core/Link';
+import {Section} from '@astryxdesign/core/Section';
+import {Text} from '@astryxdesign/core/Text';
 import {Theme} from '@astryxdesign/core/theme';
 import {deadboltTechTheme} from './themes/deadbolt-tech/deadbolt-tech';
 import {SiteHeader} from './components/SiteHeader';
 import {SiteFooter} from './components/SiteFooter';
 import {CartQuoteDrawer} from './components/CartQuoteDrawer';
 import {HomePage} from './pages/HomePage';
-import {PhonesPage} from './pages/PhonesPage';
-import {HardeningPage} from './pages/HardeningPage';
-import {RepairPage} from './pages/RepairPage';
-import {TrustAndStyleGuidePage} from './pages/TrustAndStyleGuidePage';
 import type {CartItem, PageId} from './types';
+
+const PhonesPage = lazy(() =>
+  import('./pages/PhonesPage').then((m) => ({default: m.PhonesPage})),
+);
+const HardeningPage = lazy(() =>
+  import('./pages/HardeningPage').then((m) => ({default: m.HardeningPage})),
+);
+const RepairPage = lazy(() =>
+  import('./pages/RepairPage').then((m) => ({default: m.RepairPage})),
+);
+const TrustAndStyleGuidePage = lazy(() =>
+  import('./pages/TrustAndStyleGuidePage').then((m) => ({
+    default: m.TrustAndStyleGuidePage,
+  })),
+);
 
 const PAGE_PATHS: Record<PageId, string> = {
   home: '/',
@@ -172,29 +185,41 @@ export default function App() {
                     onAddToCart={handleAddToCart}
                   />
                 )}
-                {activePage === 'phones' && (
-                  <PhonesPage
-                    onNavigate={handleNavigate}
-                    onAddToCart={handleAddToCart}
-                  />
-                )}
-                {activePage === 'hardening' && (
-                  <HardeningPage
-                    onNavigate={handleNavigate}
-                    onAddToCart={handleAddToCart}
-                  />
-                )}
-                {activePage === 'repair' && (
-                  <RepairPage
-                    onNavigate={handleNavigate}
-                    onAddToCart={handleAddToCart}
-                  />
-                )}
-                {activePage === 'trust' && (
-                  <TrustAndStyleGuidePage
-                    onNavigate={handleNavigate}
-                    onAddToCart={handleAddToCart}
-                  />
+                {activePage !== 'home' && (
+                  <Suspense
+                    fallback={
+                      <Section variant="section" padding={5}>
+                        <Text type="code" size="sm" color="secondary">
+                          Loading section…
+                        </Text>
+                      </Section>
+                    }
+                  >
+                    {activePage === 'phones' && (
+                      <PhonesPage
+                        onNavigate={handleNavigate}
+                        onAddToCart={handleAddToCart}
+                      />
+                    )}
+                    {activePage === 'hardening' && (
+                      <HardeningPage
+                        onNavigate={handleNavigate}
+                        onAddToCart={handleAddToCart}
+                      />
+                    )}
+                    {activePage === 'repair' && (
+                      <RepairPage
+                        onNavigate={handleNavigate}
+                        onAddToCart={handleAddToCart}
+                      />
+                    )}
+                    {activePage === 'trust' && (
+                      <TrustAndStyleGuidePage
+                        onNavigate={handleNavigate}
+                        onAddToCart={handleAddToCart}
+                      />
+                    )}
+                  </Suspense>
                 )}
               </VStack>
             </LayoutContent>

@@ -12,6 +12,9 @@
   "dependencies": {
     "@astryxdesign/core": "0.7.20",
     "@astryxdesign/theme-neutral": "0.7.20",
+    "@fontsource/barlow-condensed": "^5.3.1",
+    "@fontsource/figtree": "^5.3.1",
+    "@fontsource/jetbrains-mono": "^5.3.1",
     "@heroicons/react": "^2.2.0",
     "@stylexjs/stylex": "^0.19.1",
     "lucide-react": "^1.89.0",
